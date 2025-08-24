@@ -43,6 +43,10 @@ const Homepage: React.FC = () => {
             CREATE YOUR OWN
           </button>
         </div>
+        
+        <footer className="homepage-footer">
+          <p>made with <span className="heart">♥</span> for team conrad</p>
+        </footer>
       </div>
     </div>
   );
